@@ -1,0 +1,17 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0B0D10"/>
+  <circle cx="1020" cy="118" r="180" fill="#8EB8FF" fill-opacity="0.12"/>
+  <circle cx="144" cy="560" r="220" fill="#BFD2FF" fill-opacity="0.08"/>
+  <rect x="72" y="72" width="1056" height="486" rx="40" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="104" y="104" width="196" height="196" rx="36" fill="rgba(142,184,255,0.14)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="144" y="228" fill="#EEF2F7" font-size="120" font-family="Space Grotesk, Arial, sans-serif" font-weight="700">DS</text>
+  <text x="360" y="202" fill="#8EB8FF" font-size="26" font-family="Manrope, Arial, sans-serif" font-weight="700" letter-spacing="2">PORTFOLIO</text>
+  <text x="360" y="286" fill="#EEF2F7" font-size="72" font-family="Space Grotesk, Arial, sans-serif" font-weight="700">David Sandoval</text>
+  <text x="360" y="356" fill="#C7D1DC" font-size="34" font-family="Manrope, Arial, sans-serif" font-weight="500">
+    Software, Python, analytics, and a credible path toward applied AI
+  </text>
+  <text x="360" y="446" fill="#9BA7B5" font-size="26" font-family="Manrope, Arial, sans-serif" font-weight="500">
+    Industrial engineer building decision-ready products with clean technical execution.
+  </text>
+</svg>
+
